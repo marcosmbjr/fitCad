@@ -1,0 +1,91 @@
+.criar-conta {
+    width: 80%;
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 60px 50px;
+    background: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.05);
+    text-align: center;
+}
+
+
+/* titulos */
+.criar-conta h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 40px;
+}
+
+
+/* cartoes de cadastro */
+.opcoes {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 50px;
+}
+
+.tipo-card {
+    width: 400px;
+    height: 270px;
+    border: 2px solid #000;
+    border-radius: 20px;
+    padding: 25px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: 0.25s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.tipo-card:hover {
+    transform: scale(1.03);
+}
+
+.tipo-icon {
+    width: 90px;
+    margin-bottom: 15px;
+}
+
+.tipo-card h2 {
+    margin-bottom: 5px;
+    font-size: 25px;
+}
+
+.tipo-card p {
+    font-size: 16px;
+    color: #444;
+}
+
+
+/* cartao selecionado*/
+.selecionado {
+    border: 3px solid #2e8af7;
+    background: #f1f7ff;
+}
+
+
+/* botao  */
+.btn-continue {
+    width: 250px;
+    padding: 12px;
+    border-radius: 25px;
+    background: #3d3d3d;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.btn-continue:hover {
+    background: #2a2a2a;
+}

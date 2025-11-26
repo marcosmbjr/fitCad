@@ -1,0 +1,106 @@
+/* ===== TELA DE LOGIN ===== */
+
+.login-container {
+    width: 90%;
+    max-width: 550px;
+    margin: 80px auto;
+    padding: 55px 45px;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0px 2px 10px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+.login-container h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 28px;
+}
+
+.login-container h1 span {
+    color: #2e8af7;
+}
+
+/* FORM */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.login-form label {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+/* LEMBRAR-ME (corrigido) */
+.recuperar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: -10px;
+}
+
+.recuperar input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+}
+
+.recuperar label {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1;
+}
+
+/* BOTÃO */
+.btn-login-page {
+    width: 100%;
+    background: #000;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+    color: #fff;
+    font-size: 16px;
+    margin-top: 20px;
+    transition: .2s;
+}
+
+.btn-login-page:hover {
+    background: #222;
+}
+
+/* ESQUECEU A SENHA */
+.esqueceu {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+}
+
+.esqueceu a {
+    color: #2e8af7;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+.esqueceu a:hover {
+    color: #1a5fb5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+
+.msg-erro {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+}
