@@ -1,4 +1,4 @@
-/* ===== TELA DE LOGIN ===== */
+
 
 .login-container {
     width: 90%;
@@ -21,7 +21,6 @@
     color: #2e8af7;
 }
 
-/* FORM */
 .login-form {
     display: flex;
     flex-direction: column;
@@ -41,7 +40,7 @@
     font-size: 15px;
 }
 
-/* LEMBRAR-ME (corrigido) */
+
 .recuperar {
     display: flex;
     align-items: center;
@@ -60,7 +59,7 @@
     line-height: 1;
 }
 
-/* BOTÃO */
+
 .btn-login-page {
     width: 100%;
     background: #000;
@@ -78,7 +77,7 @@
     background: #222;
 }
 
-/* ESQUECEU A SENHA */
+
 .esqueceu {
     margin-top: 10px;
     text-align: center;
